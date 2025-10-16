@@ -1,7 +1,9 @@
 # Game Design Document ‐ Overview
 
 ## 1.0 Introduction
-> I think this is the thing
+> Movement Shooter
+> Deck Builder
+> Roguelike
 
 ## 1.1 Game Synopsis
 
