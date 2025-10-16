@@ -1,7 +1,7 @@
 # Game Design Document ‐ Overview
 
 ## 1.0 Introduction
-| I think this is the thing
+> I think this is the thing
 
 ## 1.1 Game Synopsis
 
