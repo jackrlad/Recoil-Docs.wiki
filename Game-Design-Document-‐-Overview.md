@@ -1,9 +1,11 @@
 # Game Design Document ‐ Overview
 
 ## 1.0 Introduction
-> Movement Shooter
-> Deck Builder
-> Roguelike
+> **Movement Shooter** - a fast-paced game about using all tools in your arsenal to dodge around and kill enemies.
+
+> **Deck Builder** - a game where you build a deck of tools, usually cards, starting with a few weaker tools and climbing your way up to more powerful tools.
+
+> **Roguelike** - a game built around a relatively short gameplay loop (~30 minutes) yet mostly precidural to make all run throughs unique.
 
 ## 1.1 Game Synopsis
 
