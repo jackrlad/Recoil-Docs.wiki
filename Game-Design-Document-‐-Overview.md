@@ -9,6 +9,8 @@
 
 ## 1.1 Game Synopsis
 
+
+
 ## 1.2 Level Types
 
 ## 1.3 Core Gameplay Structure
