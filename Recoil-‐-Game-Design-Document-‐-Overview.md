@@ -19,16 +19,19 @@ Forced to roam dunes of ash for survival, this gunslinger must use the peculiar 
 
 | Biomes | Description |
 | - | - |
-| Ash plains | The main "Biome" will be a vast desert of ash with small structures littered throughout. |
+| Ash plains | The first main biome that will be a vast desert of ash with small structures littered throughout. |
 | a | b |
 
 | Structures | Description |
 | - | - |
+| Starting pool | The location all runs start. It's full of a pure black liquid some gun upgrades are made from. |
 | Ruins | Small structures, usually dilapidated buildings housing the more basic gun upgrades. |
 | Small buildings / camps | Small structures, rarer than ruins, usually with some indication of human settlement (for example a firepit). Usually housing some of the more medium gun upgrades. |
 | Laboratories | Signified by a staircase leading down into the ground, the labs are sprawling hallways, characterised as trashed with clutter everywhere. Labs will house the stronger gun upgrades and will be the rarest of the structures. |
 
 ## 1.3 Core Gameplay Structure
+
+A standard run starts with the protagonist rising from a pool of mysterious liquid. They are placed into vast, empty region which then they will start to explore. Moving far enough from the starting pool will trigger enemies to spawn and try to attack the player. The further the player moves from the staring pool the harder the enemies get and the more structures generate. Players are given two revolvers to customise at will. They are able to switch in different gun parts and bullet types to create entirely new weapons.
 
 ## 1.4 Four Design Pillars
 
