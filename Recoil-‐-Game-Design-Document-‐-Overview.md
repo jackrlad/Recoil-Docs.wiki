@@ -20,7 +20,7 @@ Forced to roam dunes of ash for survival, this gunslinger must use the peculiar 
 | Biomes | Description |
 | - | - |
 | Ash plains | The first main biome that will be a vast desert of ash with small structures littered throughout. |
-| a | b |
+| a | there will be more I just have to think of them... |
 
 | Structures | Description |
 | - | - |
@@ -34,6 +34,14 @@ Forced to roam dunes of ash for survival, this gunslinger must use the peculiar 
 A standard run starts with the protagonist rising from a pool of mysterious liquid. They are placed into vast, empty region which then they will start to explore. Moving far enough from the starting pool will trigger enemies to spawn and try to attack the player. The further the player moves from the staring pool the harder the enemies get and the more structures generate. Players are given two revolvers to customise at will. They are able to switch in different gun parts and bullet types to create entirely new weapons.
 
 ## 1.4 Four Design Pillars
+
+1. Deep synergy depth
+
+2. Abundant movement options
+
+3. Replayability
+
+4. Vast world size
 
 ## 1.5 Intended Audience
 
