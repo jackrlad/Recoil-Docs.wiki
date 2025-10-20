@@ -35,16 +35,16 @@ A standard run starts with the protagonist rising from a pool of mysterious liqu
 
 ## 1.4 Four Design Pillars
 
-1. Deep synergy depth
+### 1. Deep synergy depth
 Reward ingenuity by designing weapon parts to have loose rules. The parts themselves aren't supposed to be too powerful but, when combined, it should allow the player to reach hights way greater than the parts they're using.
 
-2. Abundant movement options
+### 2. Abundant movement options
 This game is supposed to let the player do whatever they want and feel good about it. Movement should be fluid, controllable and relatively easy to master. If the player isn't having fun just jumping about, this pillar hasn't been reached.
 
-3. Replayability
+### 3. Replayability
 Roguelikes are only as good as how many unique runs can be made with its parts, the game should never feel repetitive. Combinations of biomes, different structures, many types of enemies and loot will shape the players run and should be diverse.
 
-4. Vast world size
+### 4. Vast world size
 The world should feel open and free, allowing the player to make their own path. The player's journey will most likely be a linear path away from the starting pool however it should the player's decision if they wish to diverge from this path.
 
 ## 1.5 Intended Audience
