@@ -1,17 +1,32 @@
-# Game Design Document ‐ Overview
+# Recoil - Game Design Document ‐ Overview
 
 ## 1.0 Introduction
+Recoil is a movement shooter roguelike designed to reward creativity and ingenuity from the player.
+
 > **Movement Shooter** - a fast-paced game about using all tools in your arsenal to dodge around and kill enemies.
 
 > **Deck Builder** - a game where you build a deck of tools, usually cards, starting with a few weaker tools and climbing your way up to more powerful tools.
 
-> **Roguelike** - a game built around a relatively short gameplay loop (~30 minutes) yet mostly precidural to make all run throughs unique.
+> **Roguelike** - a game built around a relatively short gameplay loop (~30 minutes) yet mostly procedural to make all run throughs unique.
 
 ## 1.1 Game Synopsis
 
+A dual-wielding gunslinger finds themself in a vast, forsaken land teeming with various enemies out for their blood.
 
+Forced to roam dunes of ash for survival, this gunslinger must use the peculiar resources provided to them by the land to upgrade their arsenal.
 
-## 1.2 Level Types
+## 1.2 Level Features
+
+| Biomes | Description |
+| - | - |
+| Ash plains | The main "Biome" will be a vast desert of ash with small structures littered throughout. |
+| a | b |
+
+| Structures | Description |
+| - | - |
+| Ruins | Small structures, usually dilapidated buildings housing the more basic gun upgrades. |
+| Small buildings / camps | Small structures, rarer than ruins, usually with some indication of human settlement (for example a firepit). Usually housing some of the more medium gun upgrades. |
+| Laboratories | Signified by a staircase leading down into the ground, the labs are sprawling hallways, characterised as trashed with clutter everywhere. Labs will house the stronger gun upgrades and will be the rarest of the structures. |
 
 ## 1.3 Core Gameplay Structure
 
