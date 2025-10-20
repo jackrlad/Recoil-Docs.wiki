@@ -1,1 +1,1 @@
-Welcome to the [ [ NAME WIP!!! ] ] wiki!
+Welcome to the Recoil wiki!
