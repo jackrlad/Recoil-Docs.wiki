@@ -53,7 +53,9 @@ The world should feel open and free, allowing the player to make their own path.
 
 ## 1.7 Document Scope
 
-## 2.0 Gameplay Overview
+## 2.0 Gameplay Overview (Gameplay Loop)
+
+**Far** - 
 
 ## 2.1 Area Progression
 
