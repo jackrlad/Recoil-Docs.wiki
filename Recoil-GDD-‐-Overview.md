@@ -55,7 +55,11 @@ The world should feel open and free, allowing the player to make their own path.
 
 ## 2.0 Gameplay Overview (Gameplay Loop)
 
-**Far** - 
+**Overall** -
+
+**During a run** -
+
+**Moment to moment** -
 
 ## 2.1 Area Progression
 
