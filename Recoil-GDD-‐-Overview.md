@@ -19,7 +19,8 @@ Forced to roam dunes of ash for survival, this gunslinger must use the peculiar 
 
 | Biomes | Description |
 | - | - |
-| Ash plains | The first main biome that will be a vast desert of ash with small structures littered throughout. |
+| Gentle plains | The first biome, grass as far as the eye can see with no landmarks |
+| Ash dunes | A vast desert of ash with small structures littered throughout. |
 | a | there will be more I just have to think of them... |
 
 | Structures | Description |
