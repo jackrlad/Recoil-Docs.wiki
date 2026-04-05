@@ -57,6 +57,7 @@ The world should feel open and free, allowing the player to make their own path.
 ## 2.0 Gameplay Overview (Gameplay Loop)
 
 **Overall** -
+> The Player is able to choose between a main campaign run or a sandbox mode. The main campaign involves the player moving further from the starting point, fighting harder enemies and finding better loot as you progress.
 
 **During a run** -
 
