@@ -58,7 +58,7 @@ The world should feel open and free, allowing the player to make their own path.
 
 > **Overall** - The Player is able to choose between a main campaign run or a sandbox mode. The main campaign involves the player moving further from the starting point, fighting harder enemies and finding better loot as you progress.
 
-> **During a run** - 
+> **During a run** - The player starts in a pool-like structure that signifying the starting position. 
 
 > **Moment to moment** -
 
