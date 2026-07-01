@@ -13,7 +13,7 @@ Recoil is a movement shooter roguelike designed to reward creativity and ingenui
 
 You are a facility researcher working for a company that captures and researches anomalous objects in order to eradicate them or use them to further society. 
 
-One day, while working diligently at your desk, a code red is initiated. Following protocol, you grab your handgun and head out to investigate.
+One day, while working diligently at your desk, a code red alarm blares through the facility. You grab your standard issued handgun stowed away in your drawer and head out to fight your way to the exit.
 
 ## 1.2 Level Features
 
