@@ -11,6 +11,10 @@ Recoil is a movement shooter roguelike designed to reward creativity and ingenui
 
 ## 1.1 Game Synopsis
 
+You are a facility researcher working for a company that captures and researches anomalous objects in order to eradicate them or use them to further society. 
+
+One day, while working diligently at your desk, a code red is initiated. Following protocol, you grab your handgun and head out to investigate.
+
 ## 1.2 Level Features
 
 ## 1.3 Core Gameplay Structure
