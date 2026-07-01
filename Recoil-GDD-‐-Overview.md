@@ -19,6 +19,10 @@ One day, while working diligently at your desk, a code red alarm blares through 
 
 ## 1.3 Core Gameplay Structure
 
+A standard run begins in the player’s personal office. They grab the handgun from their draw before heading out into the facility. The player must manoeuvre themselves through a seemingly infinite branch of winding hallways, abandoned offices and occasional containment rooms all while fighting off grotesque monsters of various sizes. As the player progresses, they will find themselves in increasingly strange and complex wings of the facility as if the further they travel the more reality seems to break down.
+
+On their travels, the player may find upgrades and additions for their handgun that can improve their fighting capabilities. The player will need to be careful when modding their weapon, however, as without a gun they are left to whims of their environment.
+
 ## 1.4 Four Design Pillars
 
 ## 1.5 Intended Audience
