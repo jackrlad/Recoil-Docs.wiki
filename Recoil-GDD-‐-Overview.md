@@ -25,6 +25,22 @@ On their travels, the player may find upgrades and additions for their handgun t
 
 ## 1.4 Four Design Pillars
 
+### 1. Deep synergy depth
+
+Reward ingenuity by designing weapon parts to have loose rules. The parts themselves aren't supposed to be too powerful but, when combined, it should allow the player to reach hights way greater than the parts they're using. An example of this could be using a sniper bullet as ammo for your revolver. It’s not something you should be able to accomplish in a normal setting but if you were to do this in Recoil, the bullet you would then shoot would be higher damage with a lower accuracy.
+
+### 2. Abundant movement options
+
+This game is supposed to let the player do whatever they want and feel good about it. Movement should be fluid, controllable and relatively easy to master. If the player isn't having fun just jumping about, this pillar hasn't been reached. However, movement should be optional and not forced on the player. This pillar is for movement options and won’t be reached if the player is forced to use a specific movement option.
+
+### 3. Replayability
+
+Roguelikes are only as good as how many unique runs can be made with its parts, the game should never feel repetitive. Combinations of unique corridors, different substructures, many types of enemies and loot will shape the players run and should be diverse. Due to this pillar’s complexibility, it can be reached later in the project. This would also be a feature that can be heavily strengthened after release through updates.
+
+### 4. Vast world size
+
+The world should feel open and free, allowing the player to make their own path. The player's journey will most likely be a linear path away from the starting office however the player should be given a choice, and maybe even an incentive, to diverge from this path and make their own unique way to their destination.
+
 ## 1.5 Intended Audience
 
 ## 1.6 Target Platforms
